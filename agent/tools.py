@@ -46,15 +46,12 @@ class ShopTools:
     def search_products(self, query, max_price=None):
         """Find products whose name, category or size match words in the query.
 
+        max_price is optional: None (the model sends null) means no price limit.
+
         Products are ranked by how many query words they match. Out-of-stock
         products are still returned (marked in_stock: false) so the agent can
         tell the customer and suggest an alternative.
         """
-        # Models sometimes send max_price=0 to mean "no limit", so treat
-        # any value of 0 or less as no price filter.
-        if max_price is not None and max_price <= 0:
-            max_price = None
-
         query_words = _words(query)
         results = []
         for p in self.products.values():
@@ -173,14 +170,22 @@ TOOL_SCHEMAS = [
         "name": "search_products",
         "description": "Search the Coles catalogue. Returns matching products with id, name, category, "
                        "size, price (AUD), in_stock and allergens.",
+        # strict mode: the model must send exactly these fields, so "optional"
+        # max_price is expressed as nullable. The model sends null for "no limit"
+        # instead of inventing a value like 0.
+        "strict": True,
         "parameters": {
             "type": "object",
             "properties": {
                 "query": {"type": "string", "description": "Words to search for, e.g. 'full cream milk 2L'."},
-                "max_price": {"type": "number", "description": "Maximum price in AUD. Omit it unless the "
-                                                                 "customer gave a price limit."},
+                "max_price": {
+                    "type": ["number", "null"],
+                    "description": "Maximum price in AUD, only if the customer gave a price limit. "
+                                   "Otherwise null.",
+                },
             },
-            "required": ["query"],
+            "required": ["query", "max_price"],
+            "additionalProperties": False,
         },
     },
     {
