@@ -1,0 +1,221 @@
+[
+  {
+    "order_id": "10231",
+    "customer_name": "Priya Nair",
+    "order_date": "2026-12-01",
+    "status": "delivered",
+    "delivery_address": "12 Wattle St, Newtown NSW 2042",
+    "items": [
+      {
+        "product_id": "P001",
+        "name": "Full Cream Milk 2L",
+        "quantity": 2,
+        "unit_price": 3.6,
+        "line_total": 7.2
+      },
+      {
+        "product_id": "P017",
+        "name": "White Sandwich Bread 700g",
+        "quantity": 1,
+        "unit_price": 2.8,
+        "line_total": 2.8
+      },
+      {
+        "product_id": "P010",
+        "name": "Salted Butter 250g",
+        "quantity": 1,
+        "unit_price": 3.5,
+        "line_total": 3.5
+      },
+      {
+        "product_id": "P046",
+        "name": "Cavendish Bananas 1kg",
+        "quantity": 1,
+        "unit_price": 3.9,
+        "line_total": 3.9
+      }
+    ],
+    "subtotal": 17.4,
+    "delivery_fee": 8.0,
+    "total": 25.4,
+    "currency": "AUD"
+  },
+  {
+    "order_id": "10232",
+    "customer_name": "Liam O'Connor",
+    "order_date": "2026-12-03",
+    "status": "delivered",
+    "delivery_address": "4/88 Beach Rd, St Kilda VIC 3182",
+    "items": [
+      {
+        "product_id": "P004",
+        "name": "Barista Oat Milk 1L",
+        "quantity": 3,
+        "unit_price": 3.8,
+        "line_total": 11.4
+      },
+      {
+        "product_id": "P020",
+        "name": "Gluten Free White Bread 500g",
+        "quantity": 1,
+        "unit_price": 6.8,
+        "line_total": 6.8
+      },
+      {
+        "product_id": "P029",
+        "name": "Gluten Free Penne 500g",
+        "quantity": 2,
+        "unit_price": 2.75,
+        "line_total": 5.5
+      },
+      {
+        "product_id": "P042",
+        "name": "Pink Lady Apples 1kg",
+        "quantity": 1,
+        "unit_price": 5.9,
+        "line_total": 5.9
+      }
+    ],
+    "subtotal": 29.6,
+    "delivery_fee": 8.0,
+    "total": 37.6,
+    "currency": "AUD"
+  },
+  {
+    "order_id": "10233",
+    "customer_name": "Mei Chen",
+    "order_date": "2026-12-05",
+    "status": "cancelled",
+    "delivery_address": "27 Banksia Ave, Indooroopilly QLD 4068",
+    "items": [
+      {
+        "product_id": "P024",
+        "name": "Vegemite 220g",
+        "quantity": 1,
+        "unit_price": 5.0,
+        "line_total": 5.0
+      },
+      {
+        "product_id": "P025",
+        "name": "Smooth Peanut Butter 375g",
+        "quantity": 1,
+        "unit_price": 4.5,
+        "line_total": 4.5
+      },
+      {
+        "product_id": "P039",
+        "name": "Nut & Honey Muesli Bars 6 pack",
+        "quantity": 2,
+        "unit_price": 4.2,
+        "line_total": 8.4
+      }
+    ],
+    "subtotal": 17.9,
+    "delivery_fee": 8.0,
+    "total": 25.9,
+    "currency": "AUD"
+  },
+  {
+    "order_id": "10234",
+    "customer_name": "Sam Taylor",
+    "order_date": "2026-12-08",
+    "status": "out_for_delivery",
+    "delivery_address": "9 Jacaranda Cres, Subiaco WA 6008",
+    "items": [
+      {
+        "product_id": "P001",
+        "name": "Full Cream Milk 2L",
+        "quantity": 1,
+        "unit_price": 3.6,
+        "line_total": 3.6
+      },
+      {
+        "product_id": "P007",
+        "name": "Free Range Eggs 12 pack",
+        "quantity": 1,
+        "unit_price": 6.9,
+        "line_total": 6.9
+      },
+      {
+        "product_id": "P018",
+        "name": "Wholemeal Bread 700g",
+        "quantity": 1,
+        "unit_price": 3.2,
+        "line_total": 3.2
+      },
+      {
+        "product_id": "P012",
+        "name": "Premium Cultured Butter 250g",
+        "quantity": 1,
+        "unit_price": 7.5,
+        "line_total": 7.5
+      },
+      {
+        "product_id": "P044",
+        "name": "Red Seedless Grapes 1kg",
+        "quantity": 1,
+        "unit_price": 7.9,
+        "line_total": 7.9
+      },
+      {
+        "product_id": "P038",
+        "name": "Chewy Muesli Bars Choc Chip 6 pack",
+        "quantity": 1,
+        "unit_price": 3.5,
+        "line_total": 3.5
+      }
+    ],
+    "subtotal": 32.6,
+    "delivery_fee": 8.0,
+    "total": 40.6,
+    "currency": "AUD"
+  },
+  {
+    "order_id": "10235",
+    "customer_name": "Aisha Rahman",
+    "order_date": "2026-12-10",
+    "status": "processing",
+    "delivery_address": "150 King William St, Adelaide SA 5000",
+    "items": [
+      {
+        "product_id": "P005",
+        "name": "Unsweetened Oat Milk 1L",
+        "quantity": 2,
+        "unit_price": 3.2,
+        "line_total": 6.4
+      },
+      {
+        "product_id": "P035",
+        "name": "Rolled Oats 750g",
+        "quantity": 1,
+        "unit_price": 2.9,
+        "line_total": 2.9
+      },
+      {
+        "product_id": "P043",
+        "name": "Granny Smith Apples 1kg",
+        "quantity": 1,
+        "unit_price": 4.9,
+        "line_total": 4.9
+      },
+      {
+        "product_id": "P047",
+        "name": "Lady Finger Bananas 1kg",
+        "quantity": 1,
+        "unit_price": 6.5,
+        "line_total": 6.5
+      },
+      {
+        "product_id": "P026",
+        "name": "Crunchy Peanut Butter 375g",
+        "quantity": 1,
+        "unit_price": 4.5,
+        "line_total": 4.5
+      }
+    ],
+    "subtotal": 25.2,
+    "delivery_fee": 8.0,
+    "total": 33.2,
+    "currency": "AUD"
+  }
+]
